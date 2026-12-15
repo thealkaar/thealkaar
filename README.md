@@ -1,89 +1,60 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=ALOK%20KUMAR&fontSize=65&fontColor=00F5FF&stroke=00F5FF&strokeWidth=1&background=0D1117&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20IN%20THE%20MAKING&descSize=15&descAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080608,40:390B17,100:B31335&height=260&section=header&text=ALOK%20KUMAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=16&descColor=FF9AAA&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=Initializing+Alok's+Developer+Profile...;Computer+Science+%40+MANIT+Bhopal;Turning+Ideas+Into+Working+Products;Exploring+AI%2FML+%7C+Full+Stack+%7C+DSA;Always+Building.+Never+Settling." width="100%" alt="Animated terminal introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2200&pause=600&color=FF536B&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Alok+Kumar.;Computer+Science+Undergraduate+%40+MANIT.;Software+Developer+%7C+Problem+Solver.;720%2B+DSA+Problems+Solved.;Building+Ideas.+Creating+Impact." alt="Animated introduction"/>
 
 <br/>
 
 <a href="https://github.com/thealkaar">
-<img src="https://komarev.com/ghpvc/?username=thealkaar&style=for-the-badge&color=00F5FF&label=SYSTEM+VISITS"/>
+<img src="https://komarev.com/ghpvc/?username=thealkaar&style=for-the-badge&color=8B1835&label=PROFILE+VIEWS"/>
 </a>
 <a href="https://github.com/thealkaar?tab=followers">
-<img src="https://img.shields.io/github/followers/thealkaar?style=for-the-badge&color=0891B2&label=NETWORK"/>
+<img src="https://img.shields.io/github/followers/thealkaar?style=for-the-badge&color=57101F&label=FOLLOWERS"/>
 </a>
 
 <br/><br/>
 
-[ ABOUT ](https://github.com/thealkaar#about-me) • [ PROJECTS ](https://github.com/thealkaar#featured-projects) • [ TECH STACK ](https://github.com/thealkaar#tech-stack) • [ ANALYTICS ](https://github.com/thealkaar#github-analytics) • [ CONNECT ](https://github.com/thealkaar#connect)
+[ About ](https://github.com/thealkaar#about-me) • [ Projects ](https://github.com/thealkaar#featured-projects) • [ Skills ](https://github.com/thealkaar#tech-stack) • [ Statistics ](https://github.com/thealkaar#github-statistics) • [ Contact ](https://github.com/thealkaar#connect)
 
 </div>
 
 ---
 
-<div align="center">
+## About Me
 
-### `> SYSTEM STATUS: ONLINE`
+<img align="right" width="240" src="https://github-readme-stats.vercel.app/api?username=thealkaar&show_icons=true&hide_border=true&bg_color=0D090C&title_color=FF536B&icon_color=E63956&text_color=E5DADD&hide_rank=true"/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-00F5FF?style=flat-square&logo=statuspage&logoColor=black"/>
-<img src="https://img.shields.io/badge/LOCATION-MANIT_BHOPAL-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS_GROWING-164E63?style=flat-square"/>
+I'm **Alok Kumar**, a Computer Science undergraduate at **MANIT Bhopal**.
 
-</div>
+I enjoy building software, solving challenging problems and exploring technologies that can turn ideas into meaningful products.
 
-## `01 // ABOUT ME`
+- Exploring Full Stack Development.
+- Strengthening Data Structures & Algorithms.
+- Learning Artificial Intelligence and Machine Learning.
+- Building projects that solve real-world problems.
 
-```yaml
-developer:
-  name: Alok Kumar
-  education: B.Tech Computer Science & Engineering
-  institution: MANIT Bhopal
-
-  identity:
-    - Software Developer
-    - Problem Solver
-    - Tech Enthusiast
-
-  current_focus:
-    - Data Structures & Algorithms
-    - Full Stack Development
-    - Artificial Intelligence & Machine Learning
-    - Software Engineering
-
-  philosophy: "Think deeply. Build boldly. Improve constantly."
-```
-
-I am a Computer Science undergraduate who enjoys building things, solving challenging problems and exploring technology beyond the classroom.
-
-I believe the best way to learn engineering is to build real products, experiment with ideas and understand the systems behind them.
-
-**Currently:** Turning ideas into practical applications and strengthening my foundations in software engineering.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/720%2B-DSA_PROBLEMS_SOLVED-00F5FF?style=for-the-badge&logo=leetcode&logoColor=black"/>
-
-</div>
+<br clear="right"/>
 
 ---
 
-## `02 // TECH STACK`
+## Tech Stack
 
 <div align="center">
 
-**01. Programming Languages**
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts&theme=dark"/>
 
-**02. Frontend Engineering**
+**Frontend Development**
 
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark"/>
 
-**03. Backend & Database**
+**Backend & Databases**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb&theme=dark"/>
 
-**04. Development Tools**
+**Tools & Platforms**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=dark"/>
 
@@ -91,125 +62,116 @@ I believe the best way to learn engineering is to build real products, experimen
 
 ---
 
-## `03 // FEATURED PROJECTS`
+## Featured Projects
 
 <div align="center">
 
-### `PROJECT ARCHIVE`
-
 <a href="https://github.com/thealkaar/thekedaar">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=thekedaar&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00F5FF&icon_color=00F5FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=thekedaar&theme=dark&hide_border=true&bg_color=100A0D&title_color=FF536B&icon_color=FF536B"/>
 </a>
 <a href="https://github.com/thealkaar/MeraSehar">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=MeraSehar&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00F5FF&icon_color=00F5FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=MeraSehar&theme=dark&hide_border=true&bg_color=100A0D&title_color=FF536B&icon_color=FF536B"/>
 </a>
 
 <a href="https://github.com/thealkaar/sahkaar">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=sahkaar&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00F5FF&icon_color=00F5FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=sahkaar&theme=dark&hide_border=true&bg_color=100A0D&title_color=FF536B&icon_color=FF536B"/>
 </a>
 <a href="https://github.com/thealkaar/alkaarify">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=alkaarify&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00F5FF&icon_color=00F5FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=alkaarify&theme=dark&hide_border=true&bg_color=100A0D&title_color=FF536B&icon_color=FF536B"/>
 </a>
 
 <a href="https://github.com/thealkaar/skillgap">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=skillgap&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00F5FF&icon_color=00F5FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=skillgap&theme=dark&hide_border=true&bg_color=100A0D&title_color=FF536B&icon_color=FF536B"/>
 </a>
 <a href="https://github.com/thealkaar/pmcleela">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=pmcleela&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00F5FF&icon_color=00F5FF" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=pmcleela&theme=dark&hide_border=true&bg_color=100A0D&title_color=FF536B&icon_color=FF536B"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/thealkaar?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-8B1835?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## `04 // GITHUB ANALYTICS`
+## GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=thealkaar&show_icons=true&hide_border=true&bg_color=080D18&title_color=00F5FF&icon_color=00F5FF&text_color=C9D1D9&rank_icon=github&include_all_commits=true" width="49%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thealkaar&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&bg_color=0D090C&title_color=FF536B&icon_color=E63956&text_color=E5DADD"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thealkaar&layout=compact&hide_border=true&bg_color=080D18&title_color=00F5FF&text_color=C9D1D9&langs_count=8" width="49%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thealkaar&layout=compact&theme=dark&hide_border=true&bg_color=0D090C&title_color=FF536B&text_color=E5DADD&langs_count=8"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=thealkaar&theme=dark&hide_border=true&background=080D18&ring=00F5FF&fire=00F5FF&currStreakLabel=00F5FF&sideLabels=00F5FF&dates=8B949E" width="85%"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=thealkaar&theme=dark&hide_border=true&background=0D090C&ring=FF536B&fire=FF304F&currStreakLabel=FF536B&sideLabels=FF536B&dates=B9A5AA"/>
 
 </div>
 
 ---
 
-## `05 // CONTRIBUTION MATRIX`
+## Contribution Journey
 
 <div align="center">
 
-### `ACTIVITY DETECTED`
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thealkaar&bg_color=080D18&color=00F5FF&line=0891B2&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20MATRIX" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thealkaar&bg_color=0D090C&color=FF536B&line=9E2944&point=FFB1BD&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY" width="100%"/>
 
 <br/>
 
-### `CONTRIBUTION SNAKE.exe`
-
-<img src="https://raw.githubusercontent.com/thealkaar/thealkaar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+<img src="https://img.shields.io/badge/KEEP_BUILDING-ONE_COMMIT_AT_A_TIME-8B1835?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## `06 // PROBLEM SOLVING`
+## Problem Solving
 
 <div align="center">
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LEETCODE-720%2B_SOLVED-00F5FF?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<img src="https://img.shields.io/badge/DSA-720%2B%20PROBLEMS%20SOLVED-8B1835?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/RATING-1602-0891B2?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/LEETCODE%20RATING-1602-B31335?style=for-the-badge&logo=leetcode&logoColor=white"/>
 
 <br/><br/>
 
-`[ PROBLEM SOLVING MODE: ACTIVATED ]`
+**Consistency creates progress. Progress creates excellence.**
 
 </div>
 
 ---
 
-## `07 // TROPHY ROOM`
+## Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=thealkaar&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=thealkaar&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=4"/>
 
 </div>
 
 ---
 
-## `08 // ESTABLISH CONNECTION`
+## Connect
 
 <div align="center">
 
-### `LET'S BUILD SOMETHING IMPACTFUL.`
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=700&color=FF536B&center=true&vCenter=true&width=600&lines=Let's+connect.;Let's+exchange+ideas.;Let's+build+something+meaningful." alt="Animated connection text"/>
+
+<br/><br/>
 
 <a href="https://github.com/thealkaar">
-<img src="https://img.shields.io/badge/GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-0891B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-8B1835?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-`> END OF TRANSMISSION_`
+**"The best way to predict the future is to build it."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:164E63,100:00F5FF&height=150&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B31335,50:390B17,100:080608&height=150&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
