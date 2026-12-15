@@ -1,171 +1,135 @@
-
+<!-- ==================== HERO SECTION ==================== -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:070B19,50:0F172A,100:1E1B4B&height=260&section=header&text=ALOK%20KUMAR&fontSize=64&fontColor=F8FAFC&fontAlignY=40&desc=DEVELOPER%20%E2%80%A2%20BUILDER%20%E2%80%A2%20PROBLEM%20SOLVER&descSize=15&descColor=38BDF8&descAlignY=63&animation=fadeIn" width="100%" alt="Alok Kumar Hero Banner"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1B,50:172554,100:312E81&height=180&section=header&text=ALOK%20KUMAR&fontSize=58&fontColor=FFFFFF&animation=fadeIn&desc=DESIGNING%20IDEAS.%20BUILDING%20REALITY.&descSize=15&descColor=67E8F9&descAlignY=78" width="100%"/>
+  <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=700&color=67E8F9&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Software+Developer;Problem+Solver;Always+curious.+Always+building" />
+  <!-- Animated Editorial Tagline -->
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=818CF8&center=true&vCenter=true&width=750&lines=MANIT+Bhopal+%C2%B7+Computer+Science+%26+Engineering;Turning+complex+ideas+into+working+software;720%2B+DSA+Problems+Solved+%7C+Full-Stack+%26+AI%2FML" alt="Animated Tagline"/>
 
-<br/>
+  <br/><br/>
 
-<a href="https://github.com/thealkaar">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=flat-square&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Explore-111827?style=flat-square&logo=leetcode&logoColor=FFA116"/>
-</a>
-
+  <!-- Minimalist Social Pill Bar -->
+  <a href="https://github.com/thealkaar">
+    <img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=818CF8" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/YOUR-LEETCODE-HANDLE">
+    <img src="https://img.shields.io/badge/LEETCODE-0F172A?style=for-the-badge&logo=leetcode&logoColor=38BDF8" alt="LeetCode"/>
+  </a>
+  &nbsp;
+  <a href="mailto:alokkumar27084@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email"/>
+  </a>
 </div>
 
 <br/>
 
+<!-- ==================== EDITORIAL INTRO & METRICS ==================== -->
 <table>
-<tr>
-<td width="65%" valign="middle">
-
-## Hello, I'm Alok.
-
-I'm a Computer Science undergraduate at **MANIT Bhopal**, interested in building useful products and solving meaningful problems through technology.
-
-I enjoy the process of taking an idea from a simple thought to something people can actually use.
-
-- Exploring software engineering and full-stack development.
-- Strengthening problem-solving and DSA.
-- Exploring AI and Machine Learning.
-- Building projects that solve real-world problems.
-
-**Currently:** Learning, experimenting and building.
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="<img width="1254" height="1254" alt="Friendly Professional Portrait" src="https://github.com/user-attachments/assets/8316de8c-04c9-4eac-b60e-2472cf8a0212" />
-" width="240" alt="Alok Kumar"/>
-
-**ALOK KUMAR**
-
-<sub>Developer · Creator · Learner</sub>
-
-</td>
-</tr>
+  <tr>
+    <td width="62%" valign="top">
+      <h3><code>01 /</code> Hello, I'm Alok.</h3>
+      <p>
+        I'm a Computer Science undergraduate at <strong>MANIT Bhopal</strong> focused on building practical software that solves real-world problems—from platforms empowering the informal contractor economy to campus-wide real-time apps and ML pipelines.
+      </p>
+      <p>
+        I care about clean architecture, fast execution, and writing code that actually ships.
+      </p>
+      <br/>
+      <img src="https://img.shields.io/badge/STATUS-OPEN_TO_SDE_INTERNSHIPS-0F172A?style=flat-square&labelColor=0284C7" alt="Status"/>
+      &nbsp;
+      <img src="https://komarev.com/ghpvc/?username=thealkaar&style=flat-square&color=1E1B4B&label=PROFILE+VIEWS" alt="Views"/>
+    </td>
+    <td width="38%" valign="middle" align="center">
+      <!-- Clean Compact Stats Card -->
+      <img src="https://github-readme-stats.vercel.app/api?username=thealkaar&show_icons=true&hide_border=true&hide_title=true&hide_rank=true&bg_color=0B1120&icon_color=38BDF8&text_color=CBD5E1" width="100%" alt="GitHub Metrics"/>
+    </td>
+  </tr>
 </table>
 
----
+<br/>
 
-## 01 / A little about my journey
-
-<div align="center">
-
-| 720+ | CSE | MANIT |
-|:---:|:---:|:---:|
-| Problems solved* | Undergraduate | Bhopal |
-
-</div>
-
-I believe good engineering is not just about writing code. It's about understanding problems, making thoughtful decisions and creating something that works.
-
----
-
-## 02 / Technologies I work with
+<!-- ==================== FEATURED WORK (EDITORIAL GRID) ==================== -->
+<h3><code>02 /</code> Selected Builds</h3>
+<p><em>Ideas turned into working products.</em></p>
 
 <div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts&theme=dark" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb&theme=dark" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=dark" />
-
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/thealkaar/thekedaar">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=thekedaar&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=94A3B8" width="100%" alt="Thekedaar"/>
+        </a>
+        <br/>
+        <sub><strong>Full-Stack Platform</strong> • React, Node.js, PostgreSQL, Socket.IO, Razorpay</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/thealkaar/pmcleela">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=pmcleela&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=94A3B8" width="100%" alt="PMC Leela"/>
+        </a>
+        <br/>
+        <sub><strong>Campus Mobile App</strong> • Expo Go, Node.js, Supabase, Cloudflare R2</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/thealkaar/MeraSehar">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=MeraSehar&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=94A3B8" width="100%" alt="Mera Shehar"/>
+        </a>
+        <br/>
+        <sub><strong>Civic & Agri-Tech</strong> • Real-time Mandi Rates & Local Issue Tracking</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/thealkaar/sahkaar">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=sahkaar&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=94A3B8" width="100%" alt="Sahkaar"/>
+        </a>
+        <br/>
+        <sub><strong>Contractor Ecosystem</strong> • Verified Labour & Vendor Workflows</sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
----
+<br/>
 
-## 03 / Selected projects
+<!-- ==================== CORE STACK & PROBLEM SOLVING ==================== -->
+<h3><code>03 /</code> Stack & Problem Solving</h3>
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <strong>Languages & Core</strong><br/>
+      <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts&theme=dark" alt="Languages"/><br/><br/>
+      <strong>Frontend & Mobile</strong><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" alt="Frontend"/><br/><br/>
+      <strong>Backend, Cloud & Tools</strong><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,firebase,docker,git,linux&theme=dark" alt="Backend"/>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <img src="https://streak-stats.demolab.com?user=thealkaar&hide_border=true&background=0B1120&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" width="100%" alt="Contribution Streak"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/LEETCODE-720%2B_SOLVED-0B1120?style=for-the-badge&logo=leetcode&logoColor=38BDF8" alt="LeetCode Solved"/>
+      <img src="https://img.shields.io/badge/RATING-1602-0B1120?style=for-the-badge&logo=codeforces&logoColor=818CF8" alt="Contest Rating"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ==================== ANIMATED CONTRIBUTION JOURNEY ==================== -->
+<h3><code>04 /</code> The Journey So Far</h3>
 
 <div align="center">
+  <!-- Animated Contribution Snake (Requires GitHub Action workflow) -->
+  <img src="https://raw.githubusercontent.com/thealkaar/thealkaar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated Contribution Snake"/>
 
-<a href="https://github.com/thealkaar/thekedaar">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=thekedaar&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA" />
-</a>
-<a href="https://github.com/thealkaar/MeraSehar">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=MeraSehar&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA" />
-</a>
-<a href="https://github.com/thealkaar/sahkaar">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=sahkaar&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA" />
-</a>
-<a href="https://github.com/thealkaar/alkaarify">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=thealkaar&repo=alkaarify&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA" />
-</a>
+  <br/><br/>
 
-<br/><br/>
-
-<a href="https://github.com/thealkaar?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-312E81?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <!-- Minimalist Closing Wave -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:0F172A,100:070B19&height=140&section=footer&text=LET'S%20BUILD%20SOMETHING%20MEANINGFUL.&fontSize=16&fontColor=38BDF8&fontAlignY=65&animation=fadeIn" width="100%" alt="Footer"/>
 </div>
-
----
-
-## 04 / The coding activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thealkaar&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thealkaar&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=67E8F9&langs_count=8"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=thealkaar&theme=tokyonight&hide_border=true&background=0B1020&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thealkaar&bg_color=0B1020&color=67E8F9&line=818CF8&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY" width="100%"/>
-
-</div>
-
----
-
-## 05 / Beyond the code
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Curiosity+starts+the+journey.;Consistency+keeps+it+moving.;The+best+ideas+deserve+to+be+built." />
-
-</div>
-
----
-
-<div align="center">
-
-### Have an interesting idea? Let's connect.
-
-<a href="https://github.com/thealkaar">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-*"Build with curiosity. Improve with consistency."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:080D1B&height=120&section=footer" width="100%"/>
-
-</div>
-
-<!-- Update your problem-solving count and social links when needed. -->
