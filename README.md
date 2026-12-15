@@ -41,7 +41,8 @@ I enjoy the process of taking an idea from a simple thought to something people 
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/alok-profile.webp" width="240" alt="Alok Kumar"/>
+<img src="<img width="1254" height="1254" alt="Friendly Professional Portrait" src="https://github.com/user-attachments/assets/8316de8c-04c9-4eac-b60e-2472cf8a0212" />
+" width="240" alt="Alok Kumar"/>
 
 **ALOK KUMAR**
 
